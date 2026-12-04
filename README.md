@@ -14,7 +14,7 @@
 
 ## Schedule Breakdown
 
-- **Days 22–55 (Nov 28 – Dec 31, 2026):** Core DSA and Web Tech basics aligned with Semester 2 backlog prep
+- **Days 22–55 (Nov 28 – Dec 31, 2026):** Core DSA and Web Tech basics
 - **Days 56–70 (Jan 1 – Jan 15, 2027):** C and C++ core fundamentals alongside Semester 4 start
 - **Days 71–85 (Jan 16 – Jan 30, 2027):** Java OOP and Python fundamentals
 - **Days 86–100 (Jan 31 – Feb 14, 2027):** Systems logic (OS/CO) and Semester 4 core programming logic
