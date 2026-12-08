@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 32 - Async Fetch & Cloud Sync</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 650px; margin: 2rem auto; padding: 0 1rem; background: #f8fafc; color: #0f172a; }
+    .card { background: #fff; padding: 1.25rem; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin-bottom: 1rem; }
+    .row { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+    input, select, button { padding: 0.55rem 0.75rem; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 0.95rem; }
+    input { flex: 1; }
+    button { background: #2563eb; color: #fff; border: none; cursor: pointer; font-weight: 600; }
+    button:hover { background: #1d4ed8; }
+    button.sync-btn { background: #059669; width: 100%; }
+    button.sync-btn:hover { background: #047857; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 0.65rem 0; border-bottom: 1px solid #e2e8f0; }
+    .badge { font-size: 0.75rem; padding: 0.2rem 0.5rem; border-radius: 999px; font-weight: 600; }
+    .synced { background: #dcfce7; color: #166534; }
+    .pending { background: #fef3c7; color: #92400e; }
+    #status { font-size: 0.85rem; color: #475569; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <h2>Societa Ledger — Day 32 Async Cloud Sync</h2>
+
+  <div class="card">
+    <div class="row">
+      <input type="text" id="entryTitle" placeholder="Entry title (e.g. Lift Maintenance)" />
+      <input type="number" id="entryAmount" placeholder="Amount (₹)" />
+      <select id="entryType">
+        <option value="Maintenance">Maintenance</option>
+        <option value="Expense">Expense</option>
+      </select>
+      <button id="addBtn">Add Entry</button>
+    </div>
+    <button id="syncBtn" class="sync-btn">Sync Now (Push Local + Fetch Cloud)</button>
+    <div id="status">Status: Ready</div>
+  </div>
+
+  <div class="card">
+    <h3>Ledger Entries (<span id="entryCount">0</span>)</h3>
+    <ul id="entryList"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
