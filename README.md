@@ -8,7 +8,7 @@
 
 - `01-DSA-Fundamentals-BTCE202/` — Arrays, strings, recursion, stacks, queues, linked lists, searching, sorting, trees, and hashing
 - `02-Web-Tech-Basics-BTCE203/` — HTML5, CSS3, JavaScript, jQuery, and PHP fundamentals
-- `03-C-Cpp-Core-BTCS104-BTCE201/` — Pointers, dynamic memory allocation, file handling, C++ OOP, and polymorphism
+- `03-C-Cpp--BTCS104-BTCE201/` — Pointers, dynamic memory allocation, file handling, C++ OOP, and polymorphism
 - `04-Java-Python-Core-BTCS302-BTCS305/` — Java OOP, exceptions, collections, and Python core logic
 - `05-Systems-And-Sem4-Logic/` — OS scheduling/synchronization/paging logic, CO logic, and Semester 4 practical/logic code from January 2027
 
