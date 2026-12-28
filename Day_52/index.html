@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 52 — CSE Study Log (DOM & localStorage)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>100 Days of CSE — Study Log</h1>
+      <p class="subtitle">Semantic HTML, responsive layout, DOM updates &amp; localStorage</p>
+    </div>
+  </header>
+
+  <main class="container layout-grid">
+    <section class="panel" aria-labelledby="form-heading">
+      <h2 id="form-heading">Add Topic</h2>
+      <form id="topic-form" novalidate>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="DSA">DSA</option>
+            <option value="Digital Electronics">Digital Electronics</option>
+            <option value="Web Technologies">Web Technologies</option>
+            <option value="Mathematics">Mathematics</option>
+            <option value="OS">OS</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="topic">Topic / Concept</label>
+          <input id="topic" name="topic" type="text" placeholder="e.g., Event delegation & localStorage" required />
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Save Topic</button>
+          <button type="button" id="clear-all" class="btn ghost">Clear All</button>
+        </div>
+      </form>
+      <p id="status-msg" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="list-heading">
+      <div class="list-header">
+        <h2 id="list-heading">Logged Topics</h2>
+        <span id="stats" class="badge">0 / 0 done</span>
+      </div>
+      <ul id="topic-list" class="topic-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+﻿:root {
+  --bg: #0f172a;
+  --panel: #1e293b;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --border: #334155;
+  --done: #22c55e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container { width: min(100% - 2rem, 960px); margin-inline: auto; }
+.site-header { padding: 1.5rem 0; border-bottom: 1px solid var(--border); }
+.subtitle { margin: 0.25rem 0 0; color: var(--muted); }
+
+.layout-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; padding: 1.5rem 0 3rem; }
+@media (min-width: 768px) {
+  .layout-grid { grid-template-columns: 340px 1fr; align-items: start; }
+}
+
+.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+.field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.9rem; }
+label { font-size: 0.9rem; color: var(--muted); }
+input, select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.btn { padding: 0.55rem 0.9rem; border-radius: 8px; border: 1px solid var(--border); cursor: pointer; font-weight: 600; }
+.btn.primary { background: var(--accent); color: #082f49; border-color: transparent; }
+.btn.ghost { background: transparent; color: var(--text); }
+.status { min-height: 1.2rem; margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--accent); }
+
+.list-header { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; }
+.badge { font-size: 0.8rem; padding: 0.25rem 0.6rem; border-radius: 999px; background: var(--bg); border: 1px solid var(--border); }
+.topic-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+
+.topic-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.topic-meta { display: flex; flex-direction: column; }
+.topic-subject { font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; }
+.topic-item.done .topic-title { text-decoration: line-through; color: var(--done); }
+.item-actions { display: flex; gap: 0.4rem; }
+.small-btn { padding: 0.35rem 0.6rem; font-size: 0.8rem; border-radius: 6px; border: 1px solid var(--border); background: var(--panel); color: var(--text); cursor: pointer; }
